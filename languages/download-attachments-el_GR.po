@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Download Attachments\n"
 "POT-Creation-Date: 2013-11-26 19:48+0100\n"
-"PO-Revision-Date: 2013-12-20 12:58+0200\n"
+"PO-Revision-Date: 2013-12-30 23:04+0200\n"
 "Last-Translator: \n"
 "Language-Team: dFactory <info@dfactory.pl>\n"
 "MIME-Version: 1.0\n"
@@ -58,31 +58,31 @@ msgstr "Είστε σίγουροι ότι θέλετε να επαναφέρε�
 msgid "Are you sure you want to reset number of downloads of all attachments?"
 msgstr ""
 "Είστε σίγουροι ότι θέλετε να μηδενίσετε τον αριθμό λήψεων για όλα τα "
-"συννημένα;"
+"συνημμένα;"
 
 #: ../download-attachments.php:379
 msgid "Select Attachments"
-msgstr "Επιλέξτε Συννημένα"
+msgstr "Επιλέξτε Συνημμένα"
 
 #: ../download-attachments.php:380
 msgid "Edit attachment"
-msgstr "Επεξεργασία συννημένου"
+msgstr "Επεξεργασία συνημμένου"
 
 #: ../download-attachments.php:381
 msgid "Add selected attachments"
-msgstr "Προσθήκη επιλεγμένων συννημένων"
+msgstr "Προσθήκη επιλεγμένων συνημμένων"
 
 #: ../download-attachments.php:382
 msgid "Save attachment"
-msgstr "Αποθήκευση συννημένου"
+msgstr "Αποθήκευση συνημμένου"
 
 #: ../download-attachments.php:383 ../includes/metabox.php:503
 msgid "No attachments added yet."
-msgstr "Δεν έχουν προστεθεί συννημένα."
+msgstr "Δεν έχουν προστεθεί συνημμένα."
 
 #: ../download-attachments.php:384
 msgid "Do you want to remove this attachment?"
-msgstr "Θέλετε να διαγράψετε αυτό το συννημένο;"
+msgstr "Θέλετε να διαγράψετε αυτό το συνημμένο;"
 
 #: ../download-attachments.php:385 ../includes/metabox.php:466
 msgid "Remove"
@@ -110,26 +110,26 @@ msgstr "Ρυθμίσεις"
 
 #: ../includes/functions.php:164 ../includes/shortcodes.php:56
 msgid "No attachments to download"
-msgstr "Κάνενα συννημένο για λήψη"
+msgstr "Κάνενα συνημμένο για λήψη"
 
 #: ../includes/functions.php:168 ../includes/metabox.php:307
 #: ../includes/settings.php:102 ../includes/settings.php:103
 #: ../includes/settings.php:118 ../includes/settings.php:144
 #: ../includes/shortcodes.php:60
 msgid "Download Attachments"
-msgstr "Λήψη Συννημένων"
+msgstr "Λήψη Συνημμένων"
 
 #: ../includes/functions.php:274
 msgid "Attachment size"
-msgstr "Μέγεθος συννημένου"
+msgstr "Μέγεθος συνημμένου"
 
 #: ../includes/metabox.php:261
 msgid "Order of attachments has been changed but some of them no longer exists"
-msgstr "Η σειρά των συννημένων άλλαξε αλλά κάποια δεν υπάρχουν πια"
+msgstr "Η σειρά των συνημμένων άλλαξε αλλά κάποια δεν υπάρχουν πια"
 
 #: ../includes/metabox.php:329
 msgid "Add new attachment"
-msgstr "Προσθήκη νέου συννημένου"
+msgstr "Προσθήκη νέου συνημμένου"
 
 #: ../includes/metabox.php:424
 msgid "Actions"
@@ -153,7 +153,7 @@ msgstr "Επισύναψη σε άρθρο μόνο"
 
 #: ../includes/settings.php:65
 msgid "Manage download attachments"
-msgstr "Διαχείρηση λήψη συννημένων"
+msgstr "Διαχείρηση λήψης συνημμένων"
 
 #: ../includes/settings.php:69 ../includes/settings.php:177
 msgid "Media Library"
@@ -262,7 +262,7 @@ msgstr "Περιγραφή Λήψεων στο Παρασκήνιο (Backend)"
 
 #: ../includes/settings.php:176
 msgid "Edit attachment link"
-msgstr "Επεξεργασία συνδέσμου συννημένου"
+msgstr "Επεξεργασία συνδέσμου συνημμένου"
 
 #: ../includes/settings.php:178
 msgid "Downloads in Media Library"
@@ -294,7 +294,7 @@ msgstr "Απενεργοποίηση"
 
 #: ../includes/settings.php:196
 msgid "Enter download attachments list label."
-msgstr "Εισάγετε λίστα επιγραφών για τις λήψεις συννημένων."
+msgstr "Εισάγετε λίστα επιγραφών για τις λήψεις συνημμένων."
 
 #: ../includes/settings.php:217
 msgid "Select which post types would you like to enable for your downloads."
@@ -332,7 +332,7 @@ msgstr "Σύντομο όνομα συνδέσμου Λήψεων"
 
 #: ../includes/settings.php:332
 msgid "Select where you would like your download attachments to be displayed."
-msgstr "Επιλέξτε που θέλετε να προβάλλονται οι λήψεις σηννυμένων."
+msgstr "Επιλέξτε που θέλετε να προβάλλονται οι λήψεις συνημμένων."
 
 #: ../includes/settings.php:353
 msgid ""
@@ -344,16 +344,16 @@ msgid ""
 "Select what fields to use on frontend for download attachments description."
 msgstr ""
 "Επιλέξτε ποια πεδία θα χρησιμοποιήτε στο προσκήνιο για περιγραφή των λήψεων "
-"συννημένων."
+"συνημμένων."
 
 #: ../includes/settings.php:395
 msgid "Select where you would like to edit download attachments."
-msgstr "Επιλέξτε που θέλετε να επεξεργάζεστε τις λήψεις συννημένων"
+msgstr "Επιλέξτε που θέλετε να επεξεργάζεστε τις λήψεις συνημμένων"
 
 #: ../includes/settings.php:416
 msgid "Select which attachments should be visible in Media Library window."
 msgstr ""
-"Επιλέξτε ποια συννημένα θα είναι ορατά στο παράθυρο της Βιβλιοθήκης Πολυμέσων"
+"Επιλέξτε ποια συνημμένα θα είναι ορατά στο παράθυρο της Βιβλιοθήκης Πολυμέσων"
 
 #: ../includes/settings.php:437
 msgid ""
@@ -375,7 +375,7 @@ msgid ""
 "Select user roles allowed to add, remove and manage Download Attachments."
 msgstr ""
 "Επιλέξτε το ρόλο χρηστών για προσθήκη, διαγραφή και επεξεργασία στο Λήψεις "
-"Συννημένων"
+"Συνημμένων"
 
 #: ../includes/settings.php:516
 msgid "Enable if you want all plugin data to be deleted on deactivation."
@@ -393,11 +393,11 @@ msgstr "Προέκυψε λάθος κατά το μηδενισμό των λή
 
 #: ../includes/settings.php:687
 msgid "Number of downloads of all attachments has been reset."
-msgstr "Ο αριθμός λήψεων όλων των συννημένων έχει μηδενιστεί"
+msgstr "Ο αριθμός λήψεων όλων των συνημμένων έχει μηδενιστεί"
 
 msgid ""
 "This is an auto-draft. You can not add attachments here. Please save your "
 "post first."
 msgstr ""
-"Αυτή η έκδοση είναι προσχέδιο. Δεν μπορείτε να προστέσετε συννημένα εδώ. "
+"Αυτή η έκδοση είναι προσχέδιο. Δεν μπορείτε να προστέσετε συνημμένα εδώ. "
 "Παρακαλώ πρώτα αποθηκεύστε το άρθρο σας."
